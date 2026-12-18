@@ -1531,7 +1531,7 @@ a {
   }
 }
 
-@media (max-width: 395px) {
+@media (max-width: 375px) {
   .hero-placements {
     left: 12.5%;
     top: 0;
