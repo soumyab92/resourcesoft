@@ -1,8 +1,6 @@
 // Wait until the HTML page is fully loaded
 document.addEventListener('DOMContentLoaded', function () {
-  /* ========================================================================
-     1. Close Mobile Navbar When a Link Is Clicked
-     ======================================================================== */
+  /* Close Mobile Navbar When a Link Is Clicked */
   var primaryNavbar = document.getElementById('primaryNavbar');
   if (primaryNavbar && window.bootstrap) {
     var navLinks = primaryNavbar.querySelectorAll('.nav-link');
@@ -16,9 +14,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
-  /* ========================================================================
-     2. Owl Carousel 2 Sliders (Sectors & Insights)
-     ======================================================================== */
+  /* 2 Sliders (Sectors & Insights) */
   $('#sectorsCarousel').owlCarousel({
     loop: true,
     margin: 26,
